@@ -1,4 +1,4 @@
-# Figma Local AI Heatmap Plugin
+# Fovea UI — Figma Local AI Heatmap Plugin
 
 Plugin Figma phân tích **bản đồ nhiệt ánh nhìn (Visual Attention Heatmap)**, **so sánh A/B** và **mô phỏng khả năng tiếp cận** — chạy **100% cục bộ trên máy (On-Device WASM)**, không cần cài server, không gửi hình ảnh thiết kế ra bên ngoài.
 
@@ -19,7 +19,7 @@ Plugin Figma phân tích **bản đồ nhiệt ánh nhìn (Visual Attention Heat
 
 1. Clone hoặc tải repo này về máy:
    ```bash
-   git clone https://github.com/hunkadunkaa/figma-local-heatmap.git
+   git clone https://github.com/hunkadunkaa/fovea-ui.git
    ```
 2. Mở **Figma Desktop** → chọn menu **Plugins → Development → Import plugin from manifest...**
 3. Chọn file [`plugin/manifest.json`](plugin/manifest.json).

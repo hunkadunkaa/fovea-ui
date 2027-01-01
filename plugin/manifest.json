@@ -1,0 +1,12 @@
+{
+  "name": "Local AI Heatmap",
+  "id": "local-ai-heatmap",
+  "api": "1.0.0",
+  "main": "code.js",
+  "ui": "ui.html",
+  "editorType": ["figma"],
+  "networkAccess": {
+    "allowedDomains": ["*"],
+    "reasoning": "Loads ONNX Runtime Web (WASM) and UniSal FP16 weights inside the plugin iframe for 100% local on-device saliency inference."
+  }
+}

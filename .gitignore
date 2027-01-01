@@ -1,0 +1,30 @@
+# Legacy local Python server & virtual environment (plugin is now 100% standalone WASM)
+server/
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Legacy Windows autostart scripts
+scripts/*.bat
+scripts/*.vbs
+scripts/*.ps1
+
+# Model weights & build outputs (hosted on Hugging Face, not in Git)
+build/
+*.onnx
+*.pth
+*.pt
+*.h5
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+# Personal Antigravity workspace & artifacts (không đẩy lên Git)
+/AGENTS.md
+/current.md
+/knowledge/
+/logs/
+/assets/

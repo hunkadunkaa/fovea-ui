@@ -1,5 +1,7 @@
 # Fovea UI — Figma Local AI Heatmap Plugin
 
+> **Note:** The plugin UI and documentation are currently available in **Vietnamese** only.
+
 Plugin Figma phân tích **bản đồ nhiệt ánh nhìn (Visual Attention Heatmap)**, **so sánh A/B** và **mô phỏng khả năng tiếp cận** — chạy **100% cục bộ trên máy (On-Device WASM)**, không cần cài server, không gửi hình ảnh thiết kế ra bên ngoài.
 
 ## Tính năng nổi bật

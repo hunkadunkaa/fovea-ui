@@ -1,4 +1,4 @@
-# Fovea UI — Figma Local AI Heatmap Plugin
+# FoveaUI — Figma Local AI Heatmap Plugin
 
 > **Note:** The plugin UI and documentation are currently available in **Vietnamese** only.
 
